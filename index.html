@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anti-Gravity Postal Service</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="game-container">
+        <canvas id="gameCanvas"></canvas>
+        <div id="ui-layer">
+            <div id="hud">
+                <div class="hud-item">Fuel: <span id="fuel-display">100%</span></div>
+                <div class="hud-item">Package: <span id="package-display">None</span></div>
+            </div>
+            <div id="menu-overlay" class="overlay">
+                <h1>Anti-Gravity Postal Service</h1>
+                <p>Deliver packages in a broken gravity world!</p>
+                <button id="start-btn">Start Game</button>
+            </div>
+            <div id="game-over-overlay" class="overlay hidden">
+                <h2 id="game-over-title">Game Over</h2>
+                <p id="game-over-message"></p>
+                <button id="restart-btn">Try Again</button>
+            </div>
+        </div>
+    </div>
+    <script src="src/game.js"></script>
+</body>
+
+</html>
